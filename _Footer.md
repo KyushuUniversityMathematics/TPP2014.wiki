@@ -1,1 +1,0 @@
-![TPP2014](http://imi.kyushu-u.ac.jp/lasm/tpp2014/images/logo.png)
