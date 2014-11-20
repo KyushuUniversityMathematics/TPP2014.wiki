@@ -1,10 +1,10 @@
 ## Author
-Jaques Garrigue
+Jacques Garrigue
 ## System
 Coq-8.4pl3
 ## Proofs
 [Coq Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/JaquesGarrigue)
 ## Abstract
-This is a test message.
+This is a rather dumb proof written in plain Coq.
 
 ## Return to [[Home]]
