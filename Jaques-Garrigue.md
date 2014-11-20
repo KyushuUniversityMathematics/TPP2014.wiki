@@ -1,7 +1,7 @@
 ## Author
 Jaques Garrigue
-## Theorem Prover
-Coq
+## System
+Coq-8.4pl3
 ## Proofs
 [Coq Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/JaquesGarrigue)
 ## Abstract
