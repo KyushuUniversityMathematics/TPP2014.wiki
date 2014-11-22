@@ -4,7 +4,7 @@ Welcome to the TPP2014 wiki!
 - under construction
 - Cyri Cohen (Ssreflect)  
 - Fadoua Ghourabi (Isabelle/HOL)  
-- [Jaques Garrigues](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Jaques-Garrigue)  
+- [Jaques Garrigues](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Jacques-Garrigue) (Coq) 
 - Kazuhiko Sakaguchi (Ssreflect)  
 - Kazuhisa Nakasho (Mizar)  
 - Kei Tsujimoto (HOL Light)  
