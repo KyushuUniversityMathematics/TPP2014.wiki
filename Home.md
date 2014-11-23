@@ -6,7 +6,7 @@ Welcome to the TPP2014 wiki!
 - [Kazuhiko Sakaguchi](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Kazuhiko-Sakaguchi) (Ssreflect)  
 - [Kazuhisa Nakasho](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Kazuhisa-Nakasho) (Mizar)  
 - [Kei Tsujimoto](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Kei-Tsujimoto) (HOL Light)  
-- [Masahiko Sakai](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Masahiko-Sakai) (Agda)  
+- [Masahiro Sakai](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Masahiro-Sakai) (Agda)  
 - [Mitsuharu Yamamoto](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Mitsuharu-Yamamoto) (Ssreflect, HOL4)  
 - [Sosuke Moriguchi](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Sosuke-Moriguchi) (Coq)  
 - [Takashi Miyamoto](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Takashi-Miyamoto) (Coq)  
