@@ -1,7 +1,7 @@
 ## Author
 Kei Tsujimoto
 ## System
-Ssreflect
+HOL Light
 ## Proofs
 [Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/KeiTsujimoto)
 ## Abstract
