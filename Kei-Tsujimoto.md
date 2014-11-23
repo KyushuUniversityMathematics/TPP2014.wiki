@@ -1,7 +1,7 @@
 ## Author
 Kei Tsujimoto
 ## System
-HOL Light
+HOL Light (r205)
 ## Proofs
 [Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/KeiTsujimoto)
 ## Abstract
