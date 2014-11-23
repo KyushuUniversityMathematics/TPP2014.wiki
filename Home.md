@@ -1,4 +1,4 @@
-Welcome to the TPP2014 wiki!  
+Welcome to the TPPmark2014 wiki!  
 [TPP2014 (HP)](http://imi.kyushu-u.ac.jp/lasm/tpp2014/)
 - [Cyril Cohen](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Cyril-Cohen) (Ssreflect)  
 - [Fadoua Ghourabi](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Fadoua-Ghourabi) (Isabelle/HOL)  
