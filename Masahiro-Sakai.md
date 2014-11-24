@@ -1,7 +1,8 @@
 ## Author
 Masahiro Sakai
 ## System
-Agda
+* Agda-2.4.2.1
+* agda-stdlib-0.9
 ## Proofs
 [Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/MasahiroSakai)
 ## Abstract
