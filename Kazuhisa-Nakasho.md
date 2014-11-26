@@ -5,7 +5,7 @@ Mizar 8.1.03-5.25.1218
 ## Proofs
 [Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/KazuhisaNakasho)
 ## Abstract
-This proof is written in [Mizar language](http://mizar.org/).
+Those proofs are written in [Mizar language](http://mizar.org/).
 
 The followings are the proof sketches:
 
