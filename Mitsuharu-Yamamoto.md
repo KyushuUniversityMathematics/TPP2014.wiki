@@ -1,8 +1,10 @@
 ## Author
 YAMAMOTO Mitsuharu
 ## System
-[SSReflect Proof] Coq-8.4pl5 + SSReflect 1.5 + MathComp 1.5  
-[HOL4 Proof] HOL4, Kananaskis-10  
+[SSReflect Proof]  
+Coq-8.4pl5 + SSReflect 1.5 + MathComp 1.5  
+[HOL4 Proof]  
+HOL4, Kananaskis-10  
 ## Proofs
 [Coq Proof](https://github.com/KyushuUniversityMathematics/TPP2014/blob/master/MitsuharuYamamoto/tpp2014.v)  
 [HOL4 Proof](https://github.com/KyushuUniversityMathematics/TPP2014/blob/master/MitsuharuYamamoto/tpp2014.sml)  
