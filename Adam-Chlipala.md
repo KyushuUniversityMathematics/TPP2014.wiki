@@ -3,7 +3,7 @@ Adam Chlipala
 ## System
 Coq 8.4pl4
 ## Proofs
-[Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/AdamChilipala)
+[Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/AdamChlipala)
 ## Abstract
 I decided, somewhat arbitrarily, to only use those modules of Coq's standard  
 library that I'm already familiar with, which turned out to encompass only  
