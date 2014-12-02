@@ -1,5 +1,6 @@
 Welcome to the TPPmark2014 wiki!  
 [TPP2014 (HP)](http://imi.kyushu-u.ac.jp/lasm/tpp2014/)
+- [Adam Chlipala](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Adam-Chlipala) (Coq)  
 - [Cyril Cohen](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Cyril-Cohen) (Ssreflect)  
 - [Daisuke Sato](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Daisuke-Sato) (Coq)
 - [Fadoua Ghourabi](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Fadoua-Ghourabi) (Isabelle/HOL)  
