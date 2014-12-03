@@ -14,4 +14,6 @@ For Lemma2 it suffices to show that a and b are divisible by 3. Indeed, then 3 d
 In Lemma 3, we begin with a strong induction on c (i.e. we prove the statement for c = 0 and then we prove it for any c smaller than n+1, with the induction hypothesis saying the statement is true for any c smaller than n). Indeed:
 - When c is 0, then a² + b² is 0, which means a is 0 and b is 0.
 - If c is smaller than n+1, we show that (a / 3)² + (b / 3)² = 3 (c / 3)², and apply the induction hypothesis to this identity.
+NB: The induction scheme is generated on the fly using the ssreflect elim command.
+
 ## Return to [[Home]]
