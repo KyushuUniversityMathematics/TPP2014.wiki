@@ -1,5 +1,6 @@
 Welcome to the TPPmark2014 wiki!  
-[TPP2014 (HP)](http://imi.kyushu-u.ac.jp/lasm/tpp2014/)
+[TPP2014 (HP)](http://imi.kyushu-u.ac.jp/lasm/tpp2014/)  
+  
 1. [Adam Chlipala](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Adam-Chlipala) (Coq)  
 2. [Cyril Cohen](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Cyril-Cohen) (Ssreflect)  
 3. [Daisuke Sato](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Daisuke-Sato) (Coq)
@@ -14,6 +15,6 @@ Welcome to the TPPmark2014 wiki!
 12. [Mitsuharu Yamamoto](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Mitsuharu-Yamamoto) (Ssreflect, HOL4)  
 13. [Sosuke Moriguchi](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Sosuke-Moriguchi) (Coq)  
 14. [Takashi Miyamoto](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Takashi-Miyamoto) (Coq)  
-- [Yoichi Hirai](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Yoichi-Hirai) (Ssreflect)  
-
+15. [Yoichi Hirai](https://github.com/KyushuUniversityMathematics/TPP2014/wiki/Yoichi-Hirai) (Ssreflect)  
+  
 ![TPP2014](http://imi.kyushu-u.ac.jp/lasm/tpp2014/images/logo.png)
