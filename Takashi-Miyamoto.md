@@ -9,7 +9,7 @@ used libraries
 
     Require Import Arith Ring Omega Wf_nat.
 
-induction principle for `mod3` calculation
+induction principle for `mod3` calculation : assert `forall n, P n /\ P (S n) /\ P (S(S n))` and use it.
 
     Theorem nat_ind_3 : forall P: nat -> Prop,
       P 0 -> P 1 -> P 2 -> (forall n, P n -> P (S(S(S n)))) -> 
