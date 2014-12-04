@@ -42,6 +42,7 @@ lemma
     Lemma mod3_sq_0_0 : forall n, mod3 (n * n) = 0 -> mod3 n = 0.
 
 problem 2 : same as problem 1
+
     Theorem all_mod3_0 : forall a b c, a*a + b*b = 3*c*c ->
       (mod3 a = 0) /\ (mod3 b = 0) /\ (mod3 c = 0).
 
