@@ -1,13 +1,13 @@
 ## Author
 Takashi Miyamoto
+
 ## System
-Coq
+Coq. Used libraries are `Arith Ring Omega Wf_nat`.
+
 ## Proofs
 [Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/TakashiMiyamoto)
-## Abstract
-used libraries
 
-    Require Import Arith Ring Omega Wf_nat.
+## Abstract
 
 induction principle for `mod3` calculation : assert `forall n, P n /\ P (S n) /\ P (S(S n))` and use it.
 
@@ -41,10 +41,6 @@ problem 1 : rewrite `mod3 (a*a)` with `mod3 a`, then case analysis.
 
     Theorem mod3_square_01 : forall a, (mod3 (a*a) = 0) \/ (mod3 (a*a) = 1).	
 
-lemma
-
-    Lemma mod3_sq_0_0 : forall n, mod3 (n * n) = 0 -> mod3 n = 0.
-
 problem 2 : same as problem 1
 
     Theorem all_mod3_0 : forall a b c, a*a + b*b = 3*c*c ->
@@ -62,13 +58,13 @@ lemma for infinite descent : by using `lt_wf_nat`
       (forall n : nat, P n -> exists2 m : nat, m < n & P m) ->
       forall n : nat, ~ P n.
 
-Problem 3 for `a`, `b`, `c` : apply `infinite_descent` and use `shrink_by_3`
+conditions for `a`, `b`, and `c` : apply `infinite_descent` and use `shrink_by_3`
 
     Lemma cond_of_a: forall a, ~( ~(a=0) /\ (exists b c:nat, a*a+b*b = 3*c*c)). 
     Lemma cond_of_b: forall b, ~( ~(b=0) /\ (exists a c:nat, a*a+b*b = 3*c*c)). 
     Lemma cond_of_c: forall c, ~( ~(c=0) /\ (exists a b:nat, a*a+b*b = 3*c*c)). 
 
-Problem 3 : combine these 3 lemmas
+problem 3 : combine these 3 lemmas
 
     Theorem abc_are_0 : forall a b c:nat, a*a+b*b = 3*c*c -> 
       (a = 0 /\ b = 0 /\ c = 0).
