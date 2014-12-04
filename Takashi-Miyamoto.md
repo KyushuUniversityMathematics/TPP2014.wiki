@@ -5,13 +5,17 @@ Coq
 ## Proofs
 [Proof](https://github.com/KyushuUniversityMathematics/TPP2014/tree/master/TakashiMiyamoto)
 ## Abstract
+used libraries
+
+    Require Import Arith Ring Omega Wf_nat.
+
 induction principle for `mod3` calculation
 
     Theorem nat_ind_3 : forall P: nat -> Prop,
       P 0 -> P 1 -> P 2 -> (forall n, P n -> P (S(S(S n)))) -> 
       forall n, P n.
 
-define `mod3` function
+define `mod3` function (also `div3`)
 
     Fixpoint mod3(n:nat):nat :=
     match n with
@@ -46,7 +50,7 @@ problem 2 : same as problem 1
     Theorem all_mod3_0 : forall a b c, a*a + b*b = 3*c*c ->
       (mod3 a = 0) /\ (mod3 b = 0) /\ (mod3 c = 0).
 
-lemma for shrinking `a`, `b`, and `c`
+lemma for shrinking `a`, `b`, and `c` : use result of problem 2, `mod3_0_q`, and `ring` and `omega` tactics.
 
     Lemma shrink_by_3 : forall a b c, a*a + b*b = 3*c*c ->
       (exists a' b' c', a = 3*a' /\ b = 3*b' /\ c = 3*c' /\ 
